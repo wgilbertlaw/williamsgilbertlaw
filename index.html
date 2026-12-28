@@ -1,140 +1,331 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Law Office of Williams Gilbert</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#f6f7f4;--surface:#ffffff;--ink:#14231e;--muted:#4f5e58;--green:#0f3d33;--gold:#b08a3e;--line:#d9ddd6;--on-green:#f6f7f4;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1714;--surface:#15211d;--ink:#eef0ea;--muted:#a8b4ae;--green:#0a2b24;--gold:#d2ae62;--line:#27362f;--on-green:#eef0ea}}
-:root[data-theme="dark"]{--bg:#0e1714;--surface:#15211d;--ink:#eef0ea;--muted:#a8b4ae;--green:#0a2b24;--gold:#d2ae62;--line:#27362f;--on-green:#eef0ea}
-html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Inter,system-ui,sans-serif}
-h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.15;margin:0}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
-header{border-bottom:1px solid var(--line)}
-header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:18px;padding-bottom:18px;gap:16px;flex-wrap:wrap}
-.logo{font-family:Fraunces,Georgia,serif;font-size:20px;font-weight:600;text-decoration:none}
-nav{display:flex;gap:22px;font-size:15px;flex-wrap:wrap}
-nav a{text-decoration:none;color:var(--muted)}
-nav a:hover{color:var(--ink)}
-.hero{padding:88px 0 72px}
-.hero h1{font-size:clamp(36px,6vw,62px);max-width:16em;letter-spacing:-.02em}
-.hero p{max-width:34em;color:var(--muted);font-size:19px;margin:24px 0 36px}
-.btn{display:inline-block;background:var(--green);color:var(--on-green);padding:14px 26px;border-radius:2px;text-decoration:none;font-weight:600;border:0;font-size:16px;cursor:pointer;font-family:inherit}
-.btn:hover{background:var(--gold);color:#14231e}
-.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--ink);margin-left:12px}
-.btn.alt:hover{background:var(--ink);color:var(--bg)}
-section{padding:72px 0;border-top:1px solid var(--line)}
-section h2{font-size:clamp(28px,4vw,40px);margin-bottom:12px}
-.lead{color:var(--muted);max-width:38em;margin:0 0 40px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));border:1px solid var(--line);background:var(--surface)}
-.cell{padding:28px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 -1px -1px 0}
-.cell h3{font-size:21px;margin-bottom:8px}
-.cell p{margin:0;color:var(--muted);font-size:16px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:56px}
-.two p{margin:0 0 16px;color:var(--muted)}
-.person{padding:22px 0;border-bottom:1px solid var(--line)}
-.person:first-of-type{padding-top:0}
-.person h3{font-size:22px}
-.person span{color:var(--gold);font-weight:600;font-size:15px}
-.person p{margin:6px 0 0}
-.band{background:var(--green);color:var(--on-green);border-top:0}
-.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:32px}
-.facts strong{display:block;font-family:Fraunces,Georgia,serif;font-size:44px;color:var(--gold)}
-.contact dl{margin:0}
-.contact dt{font-weight:600;margin-top:18px}
-.contact dd{margin:2px 0 0;color:var(--muted)}
-form{display:grid;gap:16px;background:var(--surface);padding:28px;border:1px solid var(--line)}
-label{display:grid;gap:6px;font-weight:500;font-size:15px}
-input,select,textarea{font:inherit;padding:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:2px;width:100%}
-textarea{min-height:110px;resize:vertical}
-#ok{display:none;color:var(--green);font-weight:600;margin:0}
-@media (prefers-color-scheme:dark){#ok{color:var(--gold)}}
-footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:14px}
-@media(max-width:760px){.two{grid-template-columns:1fr;gap:32px}.hero{padding:56px 0 48px}.btn.alt{margin:12px 0 0}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f3d33">
+  <meta name="description" content="The Law Office of Williams Gilbert has served Southwest Detroit for over 42 years. Bilingual assistance with estate planning, probate, real estate and family law.">
+  <title>Law Office of Williams Gilbert | Southwest Detroit Attorneys</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      --bg:#f7f7f3; --paper:#fff; --ink:#17251f; --muted:#5d6962;
+      --green:#0f3d33; --green-deep:#092c25; --gold:#b08a3e;
+      --line:#e2e5df; --soft:#edf1eb; --shadow:0 18px 50px rgba(15,40,31,.10);
+      --serif:"Playfair Display", Georgia, serif; --sans:"DM Sans", Arial, sans-serif;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:92px}
+    body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 var(--sans)}
+    img{display:block;max-width:100%}
+    a{color:inherit}
+    button,a{-webkit-tap-highlight-color:transparent}
+    :focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+    .container{width:min(1160px,calc(100% - 48px));margin-inline:auto}
+    .eyebrow{display:inline-flex;align-items:center;gap:12px;color:var(--gold);font-size:.76rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+    .eyebrow:before{content:"";width:30px;height:1px;background:currentColor}
+    h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.13;margin:0}
+    h1{font-size:clamp(2.8rem,6.2vw,5.35rem);letter-spacing:-.045em}
+    h2{font-size:clamp(2.1rem,4vw,3.25rem);letter-spacing:-.03em}
+    h3{font-size:1.45rem}
+    p{margin:0}
+    .muted{color:var(--muted)}
+    .site-header{position:sticky;top:0;z-index:20;background:rgba(247,247,243,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(226,229,223,.9)}
+    .header-inner{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:13px;text-decoration:none;min-width:0}
+    .brand-mark{width:43px;height:43px;display:grid;place-items:center;background:var(--green);color:#fff;font:600 1.15rem var(--serif);border:1px solid var(--gold);flex:none}
+    .brand-name{font:600 1.05rem/1.2 var(--serif);max-width:210px}
+    .brand-name small{display:block;margin-top:4px;color:var(--muted);font:600 .62rem/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase}
+    nav{display:flex;align-items:center;gap:clamp(16px,2.5vw,32px)}
+    nav a{text-decoration:none;color:#45544c;font-size:.9rem;font-weight:600}
+    nav a:hover{color:var(--gold)}
+    .nav-cta{padding:11px 17px;background:var(--green);color:white!important}
+    .hero{position:relative;overflow:hidden;background:var(--green-deep);color:#fff}
+    .hero:after{content:"";position:absolute;inset:0 0 0 auto;width:42%;background:linear-gradient(135deg,transparent 30%,rgba(176,138,62,.13));pointer-events:none}
+    .hero-inner{position:relative;z-index:1;min-height:590px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:54px;padding-block:76px}
+    .hero-copy{max-width:700px}
+    .hero .eyebrow{color:#d7b96f;margin-bottom:24px}
+    .hero h1{max-width:760px}
+    .hero h1 em{font-style:normal;color:#d7b96f}
+    .hero-copy>p{max-width:570px;color:rgba(255,255,255,.78);font-size:1.12rem;margin-top:25px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:34px}
+    .button{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:13px 22px;border:1px solid transparent;background:var(--gold);color:#18251f;text-decoration:none;font-weight:700;font-size:.9rem;transition:.2s}
+    .button:hover{transform:translateY(-2px);background:#c5a45e}
+    .button-outline{border-color:rgba(255,255,255,.48);background:transparent;color:#fff}
+    .button-outline:hover{background:#fff;color:var(--green)}
+    .hero-note{display:flex;align-items:center;gap:14px;margin-top:44px;color:rgba(255,255,255,.72);font-size:.82rem}
+    .hero-note strong{color:#fff;font:600 1.7rem var(--serif)}
+    .hero-visual{position:relative;max-width:430px;justify-self:end;width:100%}
+    .hero-visual:before{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid rgba(215,185,111,.65)}
+    .hero-visual img{position:relative;width:100%;height:470px;object-fit:cover;object-position:center 24%;filter:saturate(.88)}
+    .hero-caption{position:absolute;right:0;bottom:0;transform:translateY(50%);background:var(--gold);color:#17251f;padding:15px 20px;font:600 1.05rem var(--serif)}
+    section{padding:100px 0}
+    .section-heading{max-width:680px;margin-bottom:48px}
+    .section-heading .eyebrow{margin-bottom:18px}
+    .section-heading p{margin-top:17px;color:var(--muted);max-width:590px}
+    .intro-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:90px;align-items:start}
+    .intro-aside{position:sticky;top:120px}
+    .intro-aside .eyebrow{margin-bottom:18px}
+    .intro-copy p{color:var(--muted);font-size:1.05rem;margin-bottom:18px}
+    .intro-copy p:last-child{margin-bottom:0}
+    .proof-strip{background:var(--paper);border-block:1px solid var(--line)}
+    .proof-grid{display:grid;grid-template-columns:repeat(3,1fr)}
+    .proof-item{padding:32px 30px;border-right:1px solid var(--line)}
+    .proof-item:first-child{padding-left:0}
+    .proof-item:last-child{border:0}
+    .proof-item h3{font-size:1.2rem;margin-bottom:8px}
+    .proof-item p{color:var(--muted);font-size:.91rem}
+    .services{background:#eef1eb}
+    .service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+    .service-card{background:var(--paper);padding:28px 24px;min-height:220px;border:1px solid #e4e8e1;transition:.2s}
+    .service-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+    .service-number{display:block;color:var(--gold);font:600 1rem var(--serif);margin-bottom:30px}
+    .service-card h3{font-size:1.28rem;margin-bottom:11px}
+    .service-card p{font-size:.9rem;color:var(--muted)}
+    .attorneys{background:var(--paper)}
+    .attorney-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+    .attorney-card{border:1px solid var(--line);background:var(--bg);overflow:hidden}
+    .attorney-photo{height:360px;background:#e3e6df;overflow:hidden}
+    .attorney-photo img{width:100%;height:100%;object-fit:cover;object-position:center 25%}
+    .attorney-card:first-child .attorney-photo img{object-position:center 20%}
+    .attorney-content{padding:26px 28px 30px}
+    .attorney-content .eyebrow{font-size:.68rem;margin-bottom:9px}
+    .attorney-content h3{font-size:1.75rem}
+    .attorney-content p{margin-top:10px;color:var(--muted);font-size:.93rem}
+    .attorney-email{display:inline-block;margin-top:15px;color:var(--green);font-weight:700;text-decoration-thickness:1px;text-underline-offset:4px;overflow-wrap:anywhere}
+    .gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+    .gallery img{width:100%;height:150px;object-fit:cover;object-position:center 25%}
+    .facts{background:var(--green);color:#fff}
+    .facts .section-heading p{color:rgba(255,255,255,.72)}
+    .facts-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+    .fact{padding-top:20px;border-top:1px solid rgba(255,255,255,.25)}
+    .fact strong{display:block;color:#d7b96f;font:600 clamp(2.2rem,4vw,3.3rem) var(--serif);line-height:1.1}
+    .fact span{display:block;margin-top:10px;color:rgba(255,255,255,.78);font-size:.9rem}
+    .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:75px;align-items:start}
+    .contact-info .section-heading{margin-bottom:30px}
+    .contact-list{display:grid;gap:20px}
+    .contact-row{padding-bottom:17px;border-bottom:1px solid var(--line)}
+    .contact-row strong{display:block;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+    .contact-row p,.contact-row a{color:var(--muted);text-decoration:none}
+    .contact-row a:hover{color:var(--green);text-decoration:underline}
+    .hours-note{font-size:.83rem;color:var(--muted);margin-top:20px}
+    .enquiry{display:grid;gap:17px;padding:32px;background:var(--paper);border:1px solid var(--line);box-shadow:var(--shadow)}
+    .enquiry h3{font-size:1.7rem;margin-bottom:3px}
+    .enquiry>p{font-size:.9rem;color:var(--muted);margin-bottom:5px}
+    label{display:grid;gap:7px;font-size:.84rem;font-weight:700}
+    input,select,textarea{width:100%;border:1px solid #d9dfd7;background:#fbfcfa;color:var(--ink);padding:13px 14px;font:inherit;font-size:.94rem;border-radius:0}
+    textarea{min-height:125px;resize:vertical}
+    input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-offset:1px}
+    .enquiry .button{width:100%;cursor:pointer;font-family:inherit}
+    .form-disclaimer{font-size:.75rem!important;line-height:1.5;color:#758078!important;margin:0!important}
+    footer{background:#092c25;color:rgba(255,255,255,.72);padding:30px 0;font-size:.8rem}
+    .footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    .footer-inner a{color:#fff;text-decoration:none}
+    @media(max-width:900px){
+      .hero-inner{grid-template-columns:1fr .72fr;gap:30px;min-height:540px}
+      .hero-visual img{height:390px}
+      .service-grid{grid-template-columns:repeat(2,1fr)}
+      .intro-grid{gap:45px}
+      .contact-grid{gap:40px}
+    }
+    @media(max-width:680px){
+      .container{width:min(100% - 36px,560px)}
+      .header-inner{min-height:72px;flex-wrap:wrap;padding-block:12px}
+      .brand-name{font-size:.95rem}
+      nav{width:100%;justify-content:space-between;gap:10px;padding-bottom:4px}
+      nav a{font-size:.8rem}
+      nav .nav-cta{padding:8px 11px}
+      .hero-inner{display:flex;flex-direction:column;align-items:stretch;padding-block:62px 55px;gap:38px}
+      .hero h1{font-size:clamp(2.7rem,12vw,4rem)}
+      .hero-copy>p{font-size:1rem}
+      .hero-visual{width:78%;max-width:340px;margin:0 auto 15px}
+      .hero-visual img{height:340px}
+      section{padding:72px 0}
+      .intro-grid,.contact-grid{grid-template-columns:1fr;gap:32px}
+      .intro-aside{position:static}
+      .proof-grid{grid-template-columns:1fr}
+      .proof-item,.proof-item:first-child{padding:23px 0;border-right:0;border-bottom:1px solid var(--line)}
+      .proof-item:last-child{border-bottom:0}
+      .service-grid{grid-template-columns:1fr}
+      .service-card{min-height:0}
+      .service-number{margin-bottom:18px}
+      .attorney-grid{grid-template-columns:1fr}
+      .attorney-photo{height:390px}
+      .facts-grid{grid-template-columns:repeat(2,1fr);row-gap:30px}
+      .enquiry{padding:24px 19px}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
 </head>
 <body>
-<header><div class="wrap">
-<a class="logo" href="#top">Law Office of Williams Gilbert</a>
-<nav aria-label="Main"><a href="#about">About us</a><a href="#services">Services</a><a href="#contact">Contact</a></nav>
-</div></header>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="Law Office of Williams Gilbert home">
+      <span class="brand-mark" aria-hidden="true">WG</span>
+      <span class="brand-name">Law Office of Williams Gilbert<small>Attorneys at Law · Detroit, Michigan</small></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#about">Our firm</a>
+      <a href="#services">Practice areas</a>
+      <a href="#attorneys">Attorneys</a>
+      <a class="nav-cta" href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
 
 <main id="top">
-<div class="wrap hero">
-<h1>Michigan attorneys for family law and estate planning.</h1>
-<p>The Law Office of Williams Gilbert has served Southwest Detroit for over 42 years. Our bilingual staff is ready to assist you.</p>
-<a class="btn" href="#contact">Contact us</a><a class="btn alt" href="tel:+13134045225">Call +1 313 404 5225</a>
-</div>
+  <div class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <span class="eyebrow">Serving Southwest Detroit since 1982</span>
+        <h1>Experienced counsel.<br><em>Personal attention.</em></h1>
+        <p>The Law Office of Williams Gilbert has served Southwest Detroit for over 42 years. Our bilingual staff is ready to assist you with your legal matters.</p>
+        <div class="hero-actions">
+          <a class="button" href="#contact">Arrange a consultation</a>
+          <a class="button button-outline" href="tel:+13134045225">Call 313 404 5225</a>
+        </div>
+        <div class="hero-note"><strong>42+</strong><span>years serving individuals and families<br>throughout the Metro-Detroit area</span></div>
+      </div>
+      <div class="hero-visual">
+        <img src="assets/williams-gilbert-1.webp" alt="Attorney Williams Gilbert">
+        <div class="hero-caption">Williams Gilbert · Attorney</div>
+      </div>
+    </div>
+  </div>
 
-<section><div class="wrap"><div class="grid">
-<div class="cell"><h3>Proven track record</h3><p>We have served the Metro-Detroit area for over 42 years, with over 15,000 files. Our bilingual staff is ready to assist you.</p></div>
-<div class="cell"><h3>Personalized representation</h3><p>Quality representation in real estate, probate, wills and trusts, and other family law cases.</p></div>
-<div class="cell"><h3>Full-time support</h3><p>Our experienced attorneys and staff give you the personal attention you deserve, which is not always available at larger firms.</p></div>
-</div></div></section>
+  <div class="proof-strip">
+    <div class="container proof-grid">
+      <article class="proof-item"><h3>Established experience</h3><p>Serving the Metro-Detroit area for over four decades.</p></article>
+      <article class="proof-item"><h3>Personalized representation</h3><p>Direct attention from an experienced legal team.</p></article>
+      <article class="proof-item"><h3>Bilingual staff</h3><p>Ready to assist clients and families in our community.</p></article>
+    </div>
+  </div>
 
-<section id="about"><div class="wrap two">
-<div><h2>About us</h2></div>
-<div>
-<p>The Law Office of Williams Gilbert has served the Southwest Detroit area for over 42 years. We provide quality representation in real estate transactions, commercial and residential purchases and sales, probate administration, wills and trusts, and other family law cases.</p>
-<div class="person"><h3>Williams Gilbert</h3><span>Attorney</span><p><a href="mailto:williamsgilbert1291@gmail.com">williamsgilbert1291@gmail.com</a></p></div>
-<div class="person"><h3>Anthony V. Baker</h3><span>Attorney</span><p><a href="mailto:anthonyvbaker8@gmail.com">anthonyvbaker8@gmail.com</a></p></div>
-</div>
-</div></section>
+  <section id="about">
+    <div class="container intro-grid">
+      <div class="intro-aside">
+        <span class="eyebrow">Our firm</span>
+        <h2>Rooted in the community. Focused on your matter.</h2>
+      </div>
+      <div class="intro-copy">
+        <p>The Law Office of Williams Gilbert has served the Southwest Detroit area for over 42 years. We provide quality representation in real estate transactions, commercial and residential purchases and sales, probate administration, wills and trusts, and other family law cases.</p>
+        <p>Our experienced attorneys and staff believe clients deserve personal attention and clear communication throughout the legal process.</p>
+      </div>
+    </div>
+  </section>
 
-<section id="services"><div class="wrap">
-<h2>Services</h2>
-<p class="lead">We are here to represent you in estate planning and probate.</p>
-<div class="grid">
-<div class="cell"><h3>Estate planning</h3><p>Wills and trusts that protect your family and your property.</p></div>
-<div class="cell"><h3>Probate administration</h3><p>Guidance through the probate process after a loved one passes.</p></div>
-<div class="cell"><h3>Real estate</h3><p>Commercial and residential purchases and sales.</p></div>
-<div class="cell"><h3>Family law</h3><p>Representation in family law cases.</p></div>
-</div>
-</div></section>
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">How we can help</span>
+        <h2>Legal services for important decisions.</h2>
+        <p>We are here to represent you in estate planning, probate, real estate and family law matters.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card"><span class="service-number">01 / PLAN</span><h3>Estate planning</h3><p>Wills and trusts that help protect your family and property.</p></article>
+        <article class="service-card"><span class="service-number">02 / GUIDE</span><h3>Probate administration</h3><p>Guidance through the probate process after a loved one passes.</p></article>
+        <article class="service-card"><span class="service-number">03 / PROPERTY</span><h3>Real estate</h3><p>Commercial and residential property purchases and sales.</p></article>
+        <article class="service-card"><span class="service-number">04 / FAMILY</span><h3>Family law</h3><p>Representation in family law cases.</p></article>
+      </div>
+    </div>
+  </section>
 
-<section class="band"><div class="wrap">
-<h2>Facts about us</h2>
-<p class="lead" style="color:inherit;opacity:.85">We have been in Southwest Detroit since September 1982, and as of 2024 we have handled over 15,000 cases.</p>
-<div class="facts">
-<div><strong>15,000+</strong>cases handled</div>
-<div><strong>42+</strong>years practicing</div>
-<div><strong>185+</strong>cities served</div>
-<div><strong>1982</strong>Detroit opening</div>
-</div>
-</div></section>
+  <section class="attorneys" id="attorneys">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">Meet the attorneys</span>
+        <h2>Experienced legal representation.</h2>
+        <p>Get to know the attorneys serving clients at the Law Office of Williams Gilbert.</p>
+      </div>
+      <div class="attorney-grid">
+        <article class="attorney-card">
+          <div class="attorney-photo"><img src="assets/williams-gilbert-1.webp" alt="Williams Gilbert, attorney" loading="lazy"></div>
+          <div class="attorney-content">
+            <span class="eyebrow">Attorney</span>
+            <h3>Williams Gilbert</h3>
+            <p>Serving the Southwest Detroit community through the Law Office of Williams Gilbert.</p>
+            <a class="attorney-email" href="mailto:williamsgilbert1291@gmail.com">williamsgilbert1291@gmail.com</a>
+            <div class="gallery" aria-label="Additional photos of Williams Gilbert">
+              <img src="assets/williams-gilbert-2.webp" alt="Williams Gilbert, additional portrait" loading="lazy">
+              <img src="assets/williams-gilbert-3.webp" alt="Williams Gilbert, additional photo" loading="lazy">
+            </div>
+          </div>
+        </article>
+        <article class="attorney-card">
+          <div class="attorney-photo"><img src="assets/anthony-v-baker.webp" alt="Anthony V. Baker, attorney" loading="lazy"></div>
+          <div class="attorney-content">
+            <span class="eyebrow">Attorney</span>
+            <h3>Anthony V. Baker</h3>
+            <p>Attorney at the Law Office of Williams Gilbert.</p>
+            <a class="attorney-email" href="mailto:anthonyvbaker8@gmail.com">anthonyvbaker8@gmail.com</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
 
-<section id="contact"><div class="wrap two contact">
-<div>
-<h2>Contact us</h2>
-<p class="lead">Tell us briefly what you need and we will get back to you.</p>
-<dl>
-<dt>Office</dt><dd>1020 Springwells St, Detroit, MI 48209</dd>
-<dt>Phone</dt><dd><a href="tel:+13134045225">+1 313 404 5225</a></dd>
-<dt>Email</dt><dd><a href="mailto:williamsgilbert1291@gmail.com">williamsgilbert1291@gmail.com</a><br><a href="mailto:anthonyvbaker8@gmail.com">anthonyvbaker8@gmail.com</a></dd>
-<dt>Hours</dt><dd>Monday to Thursday, 8:30am to 5:30pm<br>Friday, 8am to 12pm</dd>
-</dl>
-</div>
-<form id="f" name="enquiry" method="POST" data-netlify="true"><input type="hidden" name="form-name" value="enquiry">
-<label>Full name<input name="name" required autocomplete="name"></label>
-<label>Email or phone<input name="contact" required></label>
-<label>Type of matter
-<select name="type"><option>Estate planning, wills and trusts</option><option>Probate administration</option><option>Real estate</option><option>Family law</option><option>Not sure</option></select></label>
-<label>How can we help?<textarea name="msg" required></textarea></label>
-<button class="btn" type="submit">Send enquiry</button>
-<p id="ok" role="status">Thank you. We will get back to you soon.</p>
-</form>
-</div></section>
+  <section class="facts">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">Our history</span>
+        <h2>Decades of service in Southwest Detroit.</h2>
+        <p>We have been in Southwest Detroit since September 1982. The figures below are taken from the information supplied for the existing website.</p>
+      </div>
+      <div class="facts-grid">
+        <div class="fact"><strong>15,000+</strong><span>files / cases handled</span></div>
+        <div class="fact"><strong>42+</strong><span>years practicing</span></div>
+        <div class="fact"><strong>185+</strong><span>cities served</span></div>
+        <div class="fact"><strong>1982</strong><span>Detroit office opened</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <div class="section-heading">
+          <span class="eyebrow">Get in touch</span>
+          <h2>Let’s discuss how we can help.</h2>
+          <p>Contact the office using the details below or send an enquiry.</p>
+        </div>
+        <div class="contact-list">
+          <div class="contact-row"><strong>Office</strong><p>1020 Springwells St, Detroit, MI 48209</p></div>
+          <div class="contact-row"><strong>Phone</strong><a href="tel:+13134045225">+1 313 404 5225</a></div>
+          <div class="contact-row"><strong>Email</strong><p><a href="mailto:williamsgilbert1291@gmail.com">williamsgilbert1291@gmail.com</a><br><a href="mailto:anthonyvbaker8@gmail.com">anthonyvbaker8@gmail.com</a></p></div>
+        </div>
+        <p class="hours-note"><strong>Office hours</strong><br>Monday to Thursday, 8:30am to 5:30pm<br>Friday, 8am to 12pm</p>
+      </div>
+      <form class="enquiry" name="enquiry" method="POST" data-netlify="true">
+        <input type="hidden" name="form-name" value="enquiry">
+        <h3>Send an enquiry</h3>
+        <p>Complete the form and the office can follow up with you.</p>
+        <label>Full name<input name="name" autocomplete="name" required></label>
+        <label>Email or phone<input name="contact" autocomplete="email" required></label>
+        <label>Type of matter
+          <select name="type">
+            <option>Estate planning, wills and trusts</option>
+            <option>Probate administration</option>
+            <option>Real estate</option>
+            <option>Family law</option>
+            <option>Not sure</option>
+          </select>
+        </label>
+        <label>How can we help?<textarea name="msg" required></textarea></label>
+        <button class="button" type="submit">Send enquiry</button>
+        <p class="form-disclaimer">Please do not include confidential or time-sensitive information in this initial enquiry. Submitting this form does not create an attorney-client relationship.</p>
+      </form>
+    </div>
+  </section>
 </main>
 
-<footer><div class="wrap">© 2026 Law Office of Williams Gilbert. This website gives general information and is not legal advice.</div></footer>
-
+<footer>
+  <div class="container footer-inner">
+    <span>© 2026 Law Office of Williams Gilbert. All rights reserved.</span>
+    <span>This website provides general information and is not legal advice.</span>
+  </div>
+</footer>
 </body>
 </html>
